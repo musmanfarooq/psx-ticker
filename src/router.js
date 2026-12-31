@@ -28,8 +28,9 @@ psxTickerRouter.get("/api/psx-prices", async (req, res) => {
       }
     }
     res.json({ prices });
-  } catch {
-    res.status(502).json({ error: "Failed to fetch PSX prices." });
+  } catch (e) {
+    console.error(e)
+    res.status(400).json({ error: "Failed to fetch PSX prices." });
   }
 });
 
