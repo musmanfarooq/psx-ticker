@@ -1,6 +1,6 @@
 {
   "name": "psx-ticker",
-  "version": "1.0.3",
+  "version": "1.0.2",
   "description": "REST API for live Pakistan Stock Exchange (PSX) prices, scraped from PSX's own market-summary page.",
   "main": "src/index.js",
   "types": "src/index.d.ts",
@@ -17,6 +17,9 @@
     "stocks",
     "api"
   ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "author": "musmanfarooq",
   "license": "ISC",
   "type": "commonjs",
